@@ -1,0 +1,4 @@
+{"skill_name":"swift-concurrency","evals":[
+  {"id":0,"prompt":"I'm upgrading to Swift 6 strict concurrency and getting compiler errors in my ViewModel: 'Main actor-isolated property can not be mutated from a nonisolated context' and 'Sending non-sendable type risks causing data races'. My ViewModel is an ObservableObject with @Published properties. How do I fix these?","expected_output":"@MainActor on ViewModel class, Sendable on data models, proper isolation boundary crossing with await","files":[]},
+  {"id":1,"prompt":"I need to fetch data from 5 different API endpoints simultaneously and combine them into a single dashboard model. If one request fails, I want to show what succeeded and surface the error for what failed — not cancel everything. How do I do this with Swift concurrency?","expected_output":"withThrowingTaskGroup or async let, partial failure handling (collecting errors alongside successes), not cancelling all on one failure","files":[]}
+]}

@@ -1,0 +1,5 @@
+# Eval workspace directories (raw benchmark outputs)
+*-workspace/
+
+# macOS
+.DS_Store

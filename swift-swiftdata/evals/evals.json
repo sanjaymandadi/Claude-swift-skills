@@ -1,0 +1,4 @@
+{"skill_name":"swift-swiftdata","evals":[
+  {"id":0,"prompt":"My iOS app is already shipped and uses SwiftData. I need to add a new 'priority' Int field to my Task model and set all existing tasks to priority 1. I can't lose any existing data. Walk me through schema versioning and migration in SwiftData.","expected_output":"VersionedSchema v1 and v2, SchemaMigrationPlan, lightweight or custom migration stage, ModelContainer with migration plan","files":[]},
+  {"id":1,"prompt":"I have a SwiftData list view that needs to let users filter tasks by category (a string property) and sort by either dueDate or title. Both the filter value and sort field change at runtime based on user selection. How do I implement this with @Query?","expected_output":"Dynamic @Query via init parameter, #Predicate with runtime value, SortDescriptor switching, init(_:) pattern","files":[]}
+]}

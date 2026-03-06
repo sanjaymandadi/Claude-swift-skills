@@ -1,0 +1,82 @@
+[
+  {
+    "query": "i need to write unit tests for my CheckoutViewModel — it calls a PaymentService and a CartRepository. how do i mock both so my tests don't hit the real stripe api or database?",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i test an async function in swift that fetches user data and can throw a NetworkError? want to test both the success and failure paths",
+    "should_trigger": true
+  },
+  {
+    "query": "i want to add snapshot tests to our ProductCard component. it has a default state, a sold-out state, and a discount badge state. using pointfree's snapshot testing library",
+    "should_trigger": true
+  },
+  {
+    "query": "writing a UI test for the login flow — email field, password field, login button. how do i set it up with XCUITest so it doesn't hit the real auth server?",
+    "should_trigger": true
+  },
+  {
+    "query": "my SearchViewModel debounces api calls and i need to test that it cancels the previous task when a new search starts before the first one finishes",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the difference between a mock, stub, spy, and fake in swift testing? when should i use each one for testing my ios app?",
+    "should_trigger": true
+  },
+  {
+    "query": "i have a UserRepository that reads from swiftdata cache and falls back to the network. i want to write an integration test that wires the real repository with an in-memory store and a mock network layer",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i set up xctest for testing @Observable viewmodel properties? i need to verify that the state changes correctly after an async operation completes",
+    "should_trigger": true
+  },
+  {
+    "query": "need to add a spy to track how many times my AnalyticsService.track() method is called during the checkout flow. the service conforms to a protocol",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the best way to organise my test files in xcode? i have unit tests, ui tests, and snapshot tests and they're all mixed together right now",
+    "should_trigger": true
+  },
+  {
+    "query": "write me a UserRepository protocol and concrete SwiftData implementation that caches users locally and refreshes from the API when stale",
+    "should_trigger": false
+  },
+  {
+    "query": "build me a product list screen in swiftui with a lazy grid, pull-to-refresh, and an empty state using ContentUnavailableView",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i fix sendable warnings in my NetworkService after upgrading to swift 6? the service is used from multiple actors",
+    "should_trigger": false
+  },
+  {
+    "query": "set up a github actions workflow that runs our xctest unit tests on every pull request and posts results to the pr",
+    "should_trigger": false
+  },
+  {
+    "query": "we're using playwright to test our react web app — how do i write a test that fills in a form and submits it?",
+    "should_trigger": false
+  },
+  {
+    "query": "write me a kotlin coroutines unit test for my android viewmodel that mocks a retrofit service",
+    "should_trigger": false
+  },
+  {
+    "query": "i need to add accessibility labels and voiceover grouping to my order history rows in swiftui",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i use taskgroup in swift 6 to run 3 api calls in parallel and collect all their results?",
+    "should_trigger": false
+  },
+  {
+    "query": "set up swiftdata for our app — we need a Cart model that persists items between sessions on ios 18",
+    "should_trigger": false
+  },
+  {
+    "query": "write a python pytest test for a fastapi endpoint that creates a new user and checks the response status code",
+    "should_trigger": false
+  }
+]

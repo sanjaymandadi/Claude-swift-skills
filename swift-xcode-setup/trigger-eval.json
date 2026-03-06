@@ -1,0 +1,82 @@
+[
+  {
+    "query": "i need to add a Staging environment to my xcode project — it should point to our test api server and have a different bundle id and app icon from the release build",
+    "should_trigger": true
+  },
+  {
+    "query": "getting a 'no signing certificate found' error in xcode when trying to run on my iPhone. i'm on a personal apple developer account. how do i fix this?",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i add the PointFree swift-snapshot-testing package to my xcode project using SPM? and should i use exact version or up to next major?",
+    "should_trigger": true
+  },
+  {
+    "query": "i want to set up xcconfig files for my Debug, Staging, and Release configurations instead of editing build settings in the xcode GUI. how do i do this?",
+    "should_trigger": true
+  },
+  {
+    "query": "my app needs push notifications — what capability do i need to add in xcode and what changes to the entitlements file? using automatic signing",
+    "should_trigger": true
+  },
+  {
+    "query": "adding a widget extension to my ios app. what target settings do i need and how do i share swift models between the main app and the widget without duplicating files?",
+    "should_trigger": true
+  },
+  {
+    "query": "what privacy usage description keys do i need to add to Info.plist if my app uses the camera, microphone, and photo library?",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i set up universal links for my app? i know i need associated domains but not sure what entitlements and Info.plist changes are needed",
+    "should_trigger": true
+  },
+  {
+    "query": "our team of 4 devs keeps getting provisioning profile conflicts. should we switch to manual signing and use fastlane match to manage certificates?",
+    "should_trigger": true
+  },
+  {
+    "query": "i want to modularise my xcode project into local swift packages — one for networking, one for the design system. how do i structure the packages and add them to the main target?",
+    "should_trigger": true
+  },
+  {
+    "query": "write me the networking layer for my ios app — URLSession-based APIClient with async/await, error handling, and JSON decoding",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i write a unit test for my LoginViewModel that mocks the AuthService? the viewmodel is @MainActor and the service is a protocol",
+    "should_trigger": false
+  },
+  {
+    "query": "build me a swiftui onboarding flow with 3 screens and a page indicator at the bottom. each screen has an image, title, and description",
+    "should_trigger": false
+  },
+  {
+    "query": "set up a github actions workflow that builds and tests our ios app on every pr. we use xcodebuild and have a staging scheme",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i submit my app to the app store? need to know about screenshots, metadata, and the review process",
+    "should_trigger": false
+  },
+  {
+    "query": "write a fastlane Fastfile that runs tests, increments the build number, and uploads to testflight on every merge to main",
+    "should_trigger": false
+  },
+  {
+    "query": "my SwiftData @Model class is getting sendable warnings in swift 6. how do i fix the concurrency issues?",
+    "should_trigger": false
+  },
+  {
+    "query": "set up an android studio project with gradle for a kotlin app targeting api 34. need separate debug and release build variants",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i implement in-app purchases using storekit 2? i need a monthly subscription and a one-time lifetime purchase",
+    "should_trigger": false
+  },
+  {
+    "query": "add push notification handling to my ios app — i need to receive silent push notifications and update local data in the background",
+    "should_trigger": false
+  }
+]

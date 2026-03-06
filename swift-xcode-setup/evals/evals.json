@@ -1,0 +1,55 @@
+{
+  "skill_name": "swift-xcode-setup",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "staging-xcconfig-setup",
+      "prompt": "I'm on a team of 3 developers. We have a development backend at api-dev.mycompany.com and a production backend at api.mycompany.com. I want a Staging build configuration that uses the staging backend (api-staging.mycompany.com), has bundle ID com.mycompany.app.staging, and shows 'MyApp (Staging)' as the display name on the home screen. Walk me through setting this up using xcconfig files (not manually editing build settings in the GUI), and show me how to read the base URL in Swift code using compilation conditions.",
+      "expected_output": "Base.xcconfig with shared settings, Staging.xcconfig including Base.xcconfig with PRODUCT_BUNDLE_IDENTIFIER override, DISPLAY_NAME, and SWIFT_ACTIVE_COMPILATION_CONDITIONS = STAGING, steps to assign xcconfig files in Project Info tab, Swift AppEnvironment enum using #if STAGING",
+      "files": [],
+      "assertions": [
+        {
+          "text": "Recommends xcconfig files (not GUI-only build setting edits) with a Base.xcconfig and Staging.xcconfig that uses #include \"Base.xcconfig\"",
+          "type": "manual"
+        },
+        {
+          "text": "Staging.xcconfig sets PRODUCT_BUNDLE_IDENTIFIER to a .staging suffix bundle ID",
+          "type": "manual"
+        },
+        {
+          "text": "Shows how to assign xcconfig files to configurations in Project → Info → Configurations",
+          "type": "manual"
+        },
+        {
+          "text": "Shows Swift code using #if STAGING (or #if DEBUG/#else chain) to select the correct base URL",
+          "type": "manual"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "eval_name": "widget-extension-shared-code",
+      "prompt": "I want to add a WidgetKit extension to my existing iOS app. The widget needs to display the user's current subscription tier from a UserProfile model that the main app already uses. How do I: (1) add the widget extension target, (2) share the UserProfile model between the app and widget without duplicating the file, and (3) pass data from the app to the widget? My app's bundle ID is com.acme.myapp.",
+      "expected_output": "Steps to add widget target via File > New > Target, recommendation to create a local Swift package (or framework target) for shared code, instructions NOT to add source files to multiple targets, App Groups setup for data sharing between app and widget extension, widget bundle ID as com.acme.myapp.widget",
+      "files": [],
+      "assertions": [
+        {
+          "text": "Recommends sharing code via a local Swift package or framework target (NOT adding the same .swift file to multiple targets)",
+          "type": "manual"
+        },
+        {
+          "text": "Mentions App Groups as the mechanism to share data (UserDefaults suite or file in shared container) between app and widget",
+          "type": "manual"
+        },
+        {
+          "text": "Widget bundle ID follows the convention of appending a suffix to the app's bundle ID (e.g. com.acme.myapp.widget)",
+          "type": "manual"
+        },
+        {
+          "text": "Mentions that the widget extension target needs its own entitlements/capabilities setup (not just the main app's)",
+          "type": "manual"
+        }
+      ]
+    }
+  ]
+}

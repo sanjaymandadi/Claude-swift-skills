@@ -1,0 +1,55 @@
+{
+  "skill_name": "swift-testing",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "async-viewmodel-loading-states",
+      "prompt": "I have a SearchViewModel with a search(query: String) async method that calls SearchServiceProtocol.fetchResults(query: String) async throws -> [SearchResult]. The ViewModel publishes results: [SearchResult], isLoading: Bool, and error: Error?. Please write: (1) the MockSearchService, (2) tests that verify results are populated on success, (3) an error is set on failure, and (4) isLoading transitions true then false during the call.",
+      "expected_output": "MockSearchService implementing SearchServiceProtocol with stubbedResults and stubbedError, async throws test methods, test for loading state transition using XCTestExpectation or AsyncPublisher, setUp/tearDown properly nilting sut and mock",
+      "files": [],
+      "assertions": [
+        {
+          "text": "MockSearchService implements SearchServiceProtocol (not a subclass of a concrete type)",
+          "type": "manual"
+        },
+        {
+          "text": "Tests use async throws function signatures (not XCTestExpectation for the happy path success/failure cases)",
+          "type": "manual"
+        },
+        {
+          "text": "setUp() injects mock via initializer (sut = SearchViewModel(service: mockService)) and tearDown() nils both",
+          "type": "manual"
+        },
+        {
+          "text": "Test names follow test_<method>_<condition>_<result> convention (e.g. test_search_withValidQuery_populatesResults)",
+          "type": "manual"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "eval_name": "xcuitest-page-object-login",
+      "prompt": "I want to write a UI test for my login flow. The test should: launch the app with mock authentication enabled via launch arguments, enter 'alice@example.com' in the email field and 'password123' in the password field, tap the login button, and assert the Home tab bar item appears. I want to use the page object pattern so the test reads like a user story and survives layout changes. Show me the page object and the test.",
+      "expected_output": "LoginScreen struct with XCUIApplication, computed properties using accessibilityIdentifier selectors (not display text), a login(email:password:) method returning Self, test using app.launchArguments with --uitesting flag, assertion using waitForExistence(timeout:)",
+      "files": [],
+      "assertions": [
+        {
+          "text": "LoginScreen (or similar) is a struct or class encapsulating element lookups and interactions (page object pattern)",
+          "type": "manual"
+        },
+        {
+          "text": "Element selectors use accessibilityIdentifier strings (e.g. app.textFields[\"login_email\"]) not display text (not app.textFields[\"Email\"])",
+          "type": "manual"
+        },
+        {
+          "text": "app.launchArguments includes a --uitesting (or equivalent) flag to enable mock auth",
+          "type": "manual"
+        },
+        {
+          "text": "Assertion uses waitForExistence(timeout:) rather than a bare XCTAssertTrue on exists",
+          "type": "manual"
+        }
+      ]
+    }
+  ]
+}

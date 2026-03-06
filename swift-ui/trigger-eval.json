@@ -1,0 +1,82 @@
+[
+  {
+    "query": "build me a product detail screen in swiftui — it needs a hero image at the top, product name, price, description, and an 'Add to Cart' button pinned to the bottom",
+    "should_trigger": true
+  },
+  {
+    "query": "i need a settings screen with sections for Account, Notifications, and About. each section has a few rows with toggles or navigation links. it should look native ios",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i add a hero transition from a product list to the detail screen in swiftui? the product image should animate smoothly between the two screens",
+    "should_trigger": true
+  },
+  {
+    "query": "my app has a search results list and when there are no results i need to show an empty state. using ios 17+ swiftui, what's the right way to do this?",
+    "should_trigger": true
+  },
+  {
+    "query": "i want to add a bottom sheet that slides up when the user taps a filter button. it should snap to half-screen and full-screen heights and have a drag indicator",
+    "should_trigger": true
+  },
+  {
+    "query": "make my order history screen accessible — it has order rows with a status badge, date, and total. how do i group these for VoiceOver and add proper labels?",
+    "should_trigger": true
+  },
+  {
+    "query": "building a tab bar app with Home, Search, Orders, and Profile tabs. how do i set this up with swiftui and handle deep linking into a specific tab?",
+    "should_trigger": true
+  },
+  {
+    "query": "i need a card grid layout for a product catalog — 2 columns on iphone, 3 on ipad. each card has an image, name, and price. using swiftui lazyvgrid",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i animate a like button in swiftui? when tapped it should bounce and switch between a hollow and filled heart sf symbol",
+    "should_trigger": true
+  },
+  {
+    "query": "my login screen has email and password fields and a button. the button should be disabled until both fields are filled and show a spinner while authenticating",
+    "should_trigger": true
+  },
+  {
+    "query": "add a pull-to-refresh to my order list view in swiftui ios 18. it should call an async function on the viewmodel when triggered",
+    "should_trigger": true
+  },
+  {
+    "query": "i need a custom navigation bar with a logo in the center and profile avatar on the right instead of the default title",
+    "should_trigger": true
+  },
+  {
+    "query": "write me a swift actor that manages a queue of background upload tasks — each task uploads a file and retries up to 3 times on failure",
+    "should_trigger": false
+  },
+  {
+    "query": "set up swiftdata persistence for our cart feature. the Cart model has items, quantities, and a user id. keep the persistence model separate from the domain struct",
+    "should_trigger": false
+  },
+  {
+    "query": "write unit tests for my CheckoutViewModel — it calls a PaymentService and i need to mock it so tests don't hit the real stripe api",
+    "should_trigger": false
+  },
+  {
+    "query": "create a react component for a product card with image, name, price, and add to cart button. use tailwind for styling",
+    "should_trigger": false
+  },
+  {
+    "query": "implement a UserRepository in clean architecture — protocol plus a concrete implementation that reads from swiftdata and falls back to the network",
+    "should_trigger": false
+  },
+  {
+    "query": "write a python fastapi endpoint that returns a paginated list of products from a postgres database",
+    "should_trigger": false
+  },
+  {
+    "query": "i'm getting swift 6 sendable errors in my NetworkClient class — it's used from multiple actors. how do i fix the concurrency warnings?",
+    "should_trigger": false
+  },
+  {
+    "query": "build a kotlin jetpack compose screen for the order history feature — card list with status chip and date",
+    "should_trigger": false
+  }
+]

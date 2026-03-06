@@ -1,0 +1,55 @@
+{
+  "skill_name": "swift-ui",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "adaptive-product-grid",
+      "prompt": "I'm building a shopping app. I need a screen that shows a grid of products. It should handle loading, empty, and error states. Products have a name, price, and image URL. The grid should adapt between iPhone and iPad, support Dark Mode, and be accessible with VoiceOver. Assume a ProductListViewModel already exists with a LoadState enum and a products array.",
+      "expected_output": "SwiftUI view with LazyVGrid using adaptive columns, switch/case on LoadState covering .loading/.empty/.loaded/.error, ContentUnavailableView for empty/error, accessibilityLabel on each card, semantic colors for Dark Mode support",
+      "files": [],
+      "assertions": [
+        {
+          "text": "Uses LazyVGrid with adaptive GridItem (not a fixed column count) so it works on both iPhone and iPad",
+          "type": "manual"
+        },
+        {
+          "text": "Handles all four states: loading (ProgressView), empty (ContentUnavailableView), loaded (grid), error (ContentUnavailableView or error message)",
+          "type": "manual"
+        },
+        {
+          "text": "Uses semantic colors (e.g., Color(.systemBackground), .primary, .secondary) rather than hardcoded light/dark values",
+          "type": "manual"
+        },
+        {
+          "text": "Each product card has an accessibilityLabel (or accessibilityElement combining name and price)",
+          "type": "manual"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "eval_name": "navigationstack-programmatic-router",
+      "prompt": "I want to set up programmatic navigation in my SwiftUI app using a Router pattern. From HomeView I should be able to navigate to ItemDetailView by calling router.showDetail(item:). From ItemDetailView I should be able to call router.popToRoot(). The Router should be an ObservableObject. Show me the Router class, how to wire it into the NavigationStack root, and how child views navigate without knowing about the stack directly.",
+      "expected_output": "Router class as @MainActor ObservableObject with @Published var path = NavigationPath(), showDetail/popToRoot methods, NavigationStack(path: $router.path) at root with .navigationDestination(for:), child views receiving router via @EnvironmentObject or init injection",
+      "files": [],
+      "assertions": [
+        {
+          "text": "Router is @MainActor ObservableObject with @Published var path = NavigationPath()",
+          "type": "manual"
+        },
+        {
+          "text": "NavigationStack is initialized with path: $router.path (not a parameterless NavigationStack)",
+          "type": "manual"
+        },
+        {
+          "text": "Uses .navigationDestination(for: SomeType.self) to map route types to destination views",
+          "type": "manual"
+        },
+        {
+          "text": "popToRoot removes all items (path.removeLast(path.count) or path = NavigationPath())",
+          "type": "manual"
+        }
+      ]
+    }
+  ]
+}

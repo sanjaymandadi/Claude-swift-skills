@@ -1,0 +1,4 @@
+{"skill_name":"swift-networking","evals":[
+  {"id":0,"prompt":"I need to build a REST API client for my iOS app. The API uses JWT auth — a short-lived access token and a longer-lived refresh token. When the access token expires (401 response), I need to silently refresh it and retry the original request without the user noticing. Show me how to implement this in Swift 6.","expected_output":"APIClient with token injection, 401 detection triggering refresh, serialized refresh Task to prevent concurrent refreshes, retry after refresh","files":[]},
+  {"id":1,"prompt":"My app needs to upload a photo to our server with a progress bar showing upload percentage. The endpoint accepts multipart/form-data with a 'file' field. Show me how to implement this in Swift 6.","expected_output":"Multipart form-data body construction, URLSession upload, progress tracking","files":[]}
+]}

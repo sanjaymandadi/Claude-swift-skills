@@ -1,0 +1,82 @@
+[
+  {
+    "query": "i'm building a new ios app for my company and need to set up a user authentication service — we're on swift 6 and ios 18. can you write me a protocol and a concrete implementation that handles login, logout, and token refresh?",
+    "should_trigger": true
+  },
+  {
+    "query": "we have a rest api returning json with snake_case keys and i need to decode it into swift structs. the response has nested objects and dates in iso8601 format. how should i set this up cleanly?",
+    "should_trigger": true
+  },
+  {
+    "query": "i've got a feature that makes 3 api calls and they can all run in parallel. right now it's sequential and slow. how do i restructure this with swift concurrency to run them at the same time?",
+    "should_trigger": true
+  },
+  {
+    "query": "can you help me write a unit test for my OrderViewModel? the viewmodel calls an OrderService to fetch orders and i need to mock the service so my tests don't hit the real api",
+    "should_trigger": true
+  },
+  {
+    "query": "i'm getting a bunch of sendable warnings in xcode since we upgraded to swift 6. my NetworkService is a class that's used from multiple places. what's the right way to fix this?",
+    "should_trigger": true
+  },
+  {
+    "query": "setting up swiftdata for the first time in our ios 18 app. we have a Product domain model (just a struct) and i want to cache products locally. how do i keep the persistence model separate from the domain model?",
+    "should_trigger": true
+  },
+  {
+    "query": "what folder structure do you recommend for a medium-sized ios app using mvvm? we have about 6 features and a shared networking layer",
+    "should_trigger": true
+  },
+  {
+    "query": "i need to add typed throws to a function that fetches a user — it can fail with either a network error or a decoding error. show me how to define the error enum and the function signature in swift 6",
+    "should_trigger": true
+  },
+  {
+    "query": "our search screen fires api calls on every keystroke and it's hammering the server. i need to debounce the search and cancel any in-flight requests when a new one starts. how do i do this with swift concurrency?",
+    "should_trigger": true
+  },
+  {
+    "query": "writing a repository layer for our app — we use clean architecture and i need a UserRepository protocol with a concrete implementation that talks to both the network and swiftdata cache. can you write both?",
+    "should_trigger": true
+  },
+  {
+    "query": "help me design the data flow for a shopping cart feature — user can add/remove items and checkout. what models, services, and viewmodels would you recommend?",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i write an async image loading component in swiftui that caches images to disk? i want it to show a placeholder while loading",
+    "should_trigger": true
+  },
+  {
+    "query": "can you build me a swiftui settings screen with a list of toggles and navigation links? needs to match our app's color scheme",
+    "should_trigger": true
+  },
+  {
+    "query": "i want to add haptic feedback when a user completes a task in my app. how do i trigger UIImpactFeedbackGenerator from a button tap in swiftui?",
+    "should_trigger": false
+  },
+  {
+    "query": "create a python script that parses our ios crash logs and groups them by error type. the logs are in ~/Downloads/crashes/",
+    "should_trigger": false
+  },
+  {
+    "query": "i need a custom swiftui chart showing monthly revenue — bars with gradient fill and an animated line overlay. using swift charts framework",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i add a swiftui sheet that slides up from the bottom when a user taps a button? should dismiss when they tap outside",
+    "should_trigger": false
+  },
+  {
+    "query": "write me a react native component for a product card that shows image, name, price and an add-to-cart button",
+    "should_trigger": false
+  },
+  {
+    "query": "i'm building a kotlin android app and need to implement a room database for offline caching. any best practices?",
+    "should_trigger": false
+  },
+  {
+    "query": "can you write a github actions workflow that builds and tests our ios app on every pull request? we use xcodebuild",
+    "should_trigger": false
+  }
+]
